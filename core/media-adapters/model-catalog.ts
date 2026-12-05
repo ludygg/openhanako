@@ -22,6 +22,10 @@ export const MODEL_CATALOG = {
     { id: "doubao-seedream-4-5-251128", name: "Seedream 4.5", aliases: ["4.5"] },
     { id: "doubao-seedream-5-0-lite-260128", name: "Seedream 5.0 Lite", aliases: ["5.0-lite"], default: true },
     { id: "doubao-seedream-5-0-260128", name: "Seedream 5.0", aliases: ["5.0"] },
+    // Agent Plan 新增
+    { id: "doubao-seedream-5-0-flash-260915", name: "Seedream 5.0 Flash", aliases: ["5.0-flash"] },
+    { id: "doubao-seedream-5-0-pro-260628", name: "Seedream 5.0 Pro", aliases: ["5.0-pro"] },
+    { id: "doubao-seedream-5-5-261028", name: "Seedream 5.5", aliases: ["5.5"] },
   ],
   openai: [
     { id: "dall-e-3", name: "DALL-E 3", aliases: ["dalle3", "dall-e-3"] },
